@@ -33,7 +33,7 @@
     "jose": "6.2.10",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "zod": "4.5.4"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@0xsequence/wallet-primitives": "3.0.11",

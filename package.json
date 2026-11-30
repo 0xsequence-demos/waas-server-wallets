@@ -47,7 +47,7 @@
     "@vitejs/plugin-react": "6.1.1",
     "@vitest/coverage-v8": "4.1.11",
     "cbor-x": "1.6.4",
-    "concurrently": "10.0.5",
+    "concurrently": "10.0.6",
     "eslint": "10.9.1",
     "prettier": "3.9.6",
     "tsx": "4.23.13",
